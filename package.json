@@ -1,0 +1,17 @@
+{
+  "name": "stremio-addon-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Stremio add-on server starter for deployment testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "cors": "^2.8.5"
+  }
+}
